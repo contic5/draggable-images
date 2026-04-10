@@ -1,6 +1,9 @@
 import './mystyle.css'
+import './style.css'
 
-const image_srcs=["apple.png","bananas.png","blueberries.png","broccoli.png","brown-rice.png","carrot.png","celery.png","chocolate-cake.png","cheeseburger.png","chocolate-cake.png","cookies.png","diet-coke.png","donuts.png","eggs.png","french-fries.png","funnel-cake.png","ice-cream.png","milk-bread.png","pizza.png","popeye-spinach.png","potato-chips.png","salad.png"];
+let image_srcs=["apple.png","bananas.png","blueberries.png","broccoli.png","brown-rice.png","carrot.png","celery.png","chocolate-cake.png","cheeseburger.png","cookies.png","diet-coke.png","donuts.png","eggs.png","french-fries.png","funnel-cake.png","ice-cream.png","milk-bread.png","pizza.png","popeye-spinach.png","potato-chips.png","salad.png"];
+image_srcs.sort();
+
 export function allowDrop(ev) 
 {
   ev.preventDefault();
